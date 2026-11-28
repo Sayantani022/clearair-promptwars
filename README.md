@@ -1,8 +1,8 @@
 # ClearAir — Personal Air-Quality Guidance
 
-**Live application:** https://anik-2007.github.io/clearair-promptwars/  
-**Browser test runner:** https://anik-2007.github.io/clearair-promptwars/tests.html  
-**GitHub repository:** https://github.com/anik-2007/clearair-promptwars
+**Live application:** https://sayantani022.github.io/clearair-promptwars/  
+**Browser test runner:** https://sayantani022.github.io/clearair-promptwars//tests.html  
+**GitHub repository:** https://github.com/Sayantani022/clearair-promptwars
 
 ClearAir is a static, browser-based air-quality guidance application. It combines a city-level air-quality lookup with household and commute inputs to generate practical exposure-reduction suggestions. Its core recommendation plan is rule-based and works independently of the optional AI explanation.
 
